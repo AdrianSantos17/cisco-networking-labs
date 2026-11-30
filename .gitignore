@@ -1,0 +1,13 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.bak
+*.tmp
+*.swp
+*.log
+.env
+.env.*
+*.zip
+# Packet Tracer labs (.pkt) are intentionally tracked.
